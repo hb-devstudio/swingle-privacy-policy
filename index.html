@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politique de confidentialité — Swingle</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --surface: #1a2332;
+      --text: #e8edf4;
+      --muted: #9aa8bc;
+      --accent: #5b9fd4;
+      --border: #2a3648;
+      --max-width: 42rem;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 1.5rem 1rem 3rem;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem 1.5rem 2rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.6rem;
+      line-height: 1.25;
+    }
+
+    .meta {
+      margin: 0 0 1.75rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    h2 {
+      margin: 2rem 0 0.75rem;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+
+    h3 {
+      margin: 1.25rem 0 0.5rem;
+      font-size: 1rem;
+    }
+
+    p {
+      margin: 0.5rem 0;
+    }
+
+    ul {
+      margin: 0.5rem 0 0.5rem 1.25rem;
+      padding: 0;
+    }
+
+    li {
+      margin: 0.35rem 0;
+    }
+
+    a {
+      color: var(--accent);
+      word-break: break-word;
+    }
+
+    strong {
+      font-weight: 600;
+    }
+
+    .notice {
+      margin: 1rem 0;
+      padding: 0.85rem 1rem;
+      border-left: 3px solid var(--accent);
+      background: rgba(91, 159, 212, 0.08);
+      border-radius: 0 6px 6px 0;
+    }
+
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Politique de confidentialité — Swingle</h1>
+    <p class="meta"><strong>Dernière mise à jour :</strong> 8 août 2026</p>
+
+    <p>
+      La présente politique décrit comment <strong>hb devstudio</strong> (« nous », « notre ») traite les données
+      lorsque vous utilisez l'application mobile <strong>Swingle</strong> (identifiant Android&nbsp;:
+      <code>com.hbdevstudio.swingle</code>).
+    </p>
+    <p>
+      En utilisant Swingle, vous acceptez les pratiques décrites ci-dessous. Si vous n'êtes pas d'accord,
+      veuillez ne pas utiliser l'application.
+    </p>
+
+    <h2>1. Responsable du traitement</h2>
+    <ul>
+      <li><strong>Éditeur :</strong> hb devstudio</li>
+      <li><strong>Contact :</strong> <a href="mailto:brini.hamdi@gmail.com">brini.hamdi@gmail.com</a></li>
+      <li><strong>Application :</strong> Swingle (<code>com.hbdevstudio.swingle</code>)</li>
+    </ul>
+
+    <h2>2. Données collectées par Swingle</h2>
+    <p>
+      Swingle est un jeu d'arcade. Nous ne demandons pas de nom réel, d'adresse e-mail ni de compte obligatoire
+      pour jouer. Les données suivantes peuvent être traitées selon les fonctionnalités que vous utilisez.
+    </p>
+
+    <h3>2.1 Données stockées localement sur votre appareil</h3>
+    <ul>
+      <li><strong>Pseudo</strong> choisi par le joueur (16 caractères maximum)</li>
+      <li><strong>Identifiant joueur</strong> (UUID généré ou dérivé de votre compte Google Play Games)</li>
+      <li>Préférences de jeu et progression locale (scores, badges, paramètres)</li>
+    </ul>
+    <p>Ces données restent sur votre appareil sauf si vous participez au classement en ligne (voir ci-dessous).</p>
+
+    <h3>2.2 Classement en ligne (backend Supabase)</h3>
+    <p>
+      Si vous envoyez un score au classement quotidien ou global, les données suivantes sont transmises et
+      stockées sur nos serveurs hébergés par <strong>Supabase</strong>&nbsp;:
+    </p>
+    <ul>
+      <li>Votre <strong>pseudo</strong></li>
+      <li>Votre <strong>identifiant joueur</strong> (UUID)</li>
+      <li>Votre <strong>score</strong> (distance parcourue en mètres)</li>
+      <li>Les données de <strong>replay</strong> («&nbsp;ghost&nbsp;») de la partie, pour permettre aux autres joueurs de visualiser votre parcours</li>
+      <li>Les <strong>badges</strong> débloqués, le cas échéant</li>
+    </ul>
+    <p>
+      <strong>Aucun nom réel, adresse e-mail ni donnée de paiement</strong> n'est stocké par le jeu sur ce backend.
+    </p>
+    <p>
+      Politique de confidentialité de Supabase&nbsp;:
+      <a href="https://supabase.com/privacy" rel="noopener noreferrer">https://supabase.com/privacy</a>
+    </p>
+
+    <h3>2.3 Google Play Games Services (connexion optionnelle)</h3>
+    <p>
+      Vous pouvez, de manière facultative, vous connecter avec votre compte Google Play Games. Dans ce cas,
+      Google nous transmet&nbsp;:
+    </p>
+    <ul>
+      <li>Votre <strong>identifiant joueur Google Play Games</strong></li>
+      <li>Votre <strong>pseudo d'affichage Google</strong> (utilisé comme pseudo dans le jeu si vous l'acceptez)</li>
+    </ul>
+    <p>
+      Ces informations servent uniquement à associer vos scores et succès à votre compte Google Play Games.
+      La connexion n'est jamais obligatoire pour jouer.
+    </p>
+    <p>
+      Politique de confidentialité de Google&nbsp;:
+      <a href="https://policies.google.com/privacy" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+    </p>
+
+    <h3>2.4 Publicités (Google AdMob)</h3>
+    <p>
+      Swingle affiche des <strong>publicités récompensées</strong> (optionnelles) et des
+      <strong>publicités interstitielles</strong> (notamment au retour au menu principal). Google AdMob peut
+      collecter notamment&nbsp;:
+    </p>
+    <ul>
+      <li>L'<strong>identifiant publicitaire</strong> de votre appareil (Advertising ID)</li>
+      <li>Des <strong>données d'interaction</strong> avec les annonces (affichage, clic, récompense obtenue)</li>
+    </ul>
+    <p>
+      Ces données sont utilisées à des fins de diffusion et de mesure publicitaire. Le traitement est régi par
+      la politique de confidentialité de Google. Vous pouvez limiter la publicité personnalisée dans les
+      paramètres de votre appareil Android.
+    </p>
+    <p>
+      Politique de confidentialité de Google / AdMob&nbsp;:
+      <a href="https://policies.google.com/privacy" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+    </p>
+
+    <h3>2.5 Achats intégrés («&nbsp;Retirer les pubs&nbsp;»)</h3>
+    <div class="notice">
+      <p>
+        L'achat pour supprimer les publicités interstitielles est géré entièrement par
+        <strong>Google Play Billing</strong>. Le jeu ne reçoit ni ne stocke aucune donnée de paiement
+        (numéro de carte, coordonnées bancaires, etc.). Seul l'état de l'achat (actif ou non) est conservé
+        localement pour désactiver les interstitiels.
+      </p>
+    </div>
+    <p>
+      Politique de confidentialité de Google Play&nbsp;:
+      <a href="https://policies.google.com/privacy" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+    </p>
+
+    <h2>3. Données que nous ne collectons pas</h2>
+    <ul>
+      <li>Localisation GPS</li>
+      <li>Contacts, photos, fichiers ou médias de l'appareil</li>
+      <li>Microphone ou caméra</li>
+      <li>Adresse e-mail (sauf si vous nous contactez volontairement)</li>
+      <li>Données de paiement</li>
+    </ul>
+    <p>Swingle ne demande aucune permission sensible de ce type.</p>
+
+    <h2>4. Finalités du traitement</h2>
+    <ul>
+      <li>Permettre le jeu et l'affichage des classements</li>
+      <li>Synchroniser scores, replays et badges avec le serveur en ligne</li>
+      <li>Associer la progression à un compte Google Play Games (si vous vous connectez)</li>
+      <li>Diffuser des publicités et mesurer leur performance (AdMob)</li>
+      <li>Activer l'achat «&nbsp;Retirer les pubs&nbsp;» via Google Play</li>
+      <li>Répondre à vos demandes (exercice de vos droits, support)</li>
+    </ul>
+
+    <h2>5. Partage avec des tiers</h2>
+    <p>Nous ne vendons pas vos données. Elles peuvent être traitées par&nbsp;:</p>
+    <ul>
+      <li><strong>Supabase</strong> — hébergement du classement en ligne</li>
+      <li><strong>Google</strong> — Play Games Services, AdMob, Play Billing</li>
+    </ul>
+    <p>Chaque prestataire applique sa propre politique de confidentialité (liens ci-dessus).</p>
+
+    <h2>6. Conservation des données</h2>
+    <ul>
+      <li><strong>Données locales</strong> : conservées sur votre appareil jusqu'à désinstallation de l'application ou réinitialisation des données.</li>
+      <li><strong>Classement en ligne</strong> : scores, pseudos, replays et badges conservés tant qu'ils sont nécessaires au fonctionnement des classements, sauf demande de suppression de votre part.</li>
+      <li><strong>Données publicitaires</strong> : selon les durées définies par Google AdMob.</li>
+    </ul>
+
+    <h2>7. Enfants</h2>
+    <p>
+      Swingle <strong>n'est pas destiné aux enfants de moins de 13&nbsp;ans</strong>. Nous ne ciblons pas
+      volontairement ce public et ne collectons pas sciemment de données personnelles d'enfants de moins de
+      13&nbsp;ans. Cette politique est alignée avec la déclaration «&nbsp;Cible&nbsp;» de l'application dans
+      Google Play Console.
+    </p>
+
+    <h2>8. Vos droits</h2>
+    <p>
+      Conformément au Règlement général sur la protection des données (RGPD), vous disposez notamment des droits
+      d'accès, de rectification, d'effacement, de limitation et d'opposition concernant vos données.
+    </p>
+    <h3>Demande de suppression</h3>
+    <p>
+      Pour demander la <strong>suppression de votre pseudo, score, replay et badges</strong> associés à votre
+      identifiant joueur, envoyez un e-mail à
+      <a href="mailto:brini.hamdi@gmail.com">brini.hamdi@gmail.com</a> en indiquant, si possible, votre
+      identifiant joueur (UUID visible dans les paramètres du jeu ou fourni lors de la connexion Google Play Games).
+      Nous traiterons votre demande dans un délai raisonnable (30 jours maximum).
+    </p>
+    <p>
+      Vous pouvez également déposer une réclamation auprès de la CNIL&nbsp;:
+      <a href="https://www.cnil.fr" rel="noopener noreferrer">https://www.cnil.fr</a>
+    </p>
+
+    <h2>9. Sécurité</h2>
+    <p>
+      Les échanges avec nos serveurs utilisent le chiffrement HTTPS. Nous mettons en œuvre des mesures
+      raisonnables pour protéger les données du classement. Aucun système n'étant totalement infaillible,
+      nous ne pouvons garantir une sécurité absolue.
+    </p>
+
+    <h2>10. Modifications</h2>
+    <p>
+      Nous pouvons mettre à jour cette politique. La date de dernière mise à jour figure en haut de cette page.
+      En cas de changement important, nous pourrons l'indiquer dans l'application ou sur cette page.
+    </p>
+
+    <h2>11. Contact</h2>
+    <p>
+      Pour toute question relative à cette politique ou à vos données personnelles&nbsp;:<br>
+      <strong>hb devstudio</strong> — <a href="mailto:brini.hamdi@gmail.com">brini.hamdi@gmail.com</a>
+    </p>
+
+    <footer>
+      © hb devstudio — Swingle (<code>com.hbdevstudio.swingle</code>)
+    </footer>
+  </main>
+</body>
+</html>
